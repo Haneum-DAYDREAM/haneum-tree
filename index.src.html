@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="en" data-concept="reverie">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Daydream : Christmas Seal 2026 — Haneum's Nine Seals</title>
+<meta name="description" content="Nine tracks of JANG HANEUM's [DAYDREAM] pressed onto a Christmas tree as vintage seals — Daydream : Christmas Seal 2026." />
+<style>
+/* ================= FONTS (all local, no network) ================= */
+@font-face{font-family:'Instrument Serif';src:url('../assets/fonts/InstrumentSerif-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Instrument Serif';src:url('../assets/fonts/InstrumentSerif-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'DM Mono';src:url('../assets/fonts/DMMono-Light.ttf') format('truetype');font-weight:300;font-style:normal;font-display:block}
+@font-face{font-family:'DM Mono';src:url('../assets/fonts/DMMono-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Pretendard Variable';src:url('../assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:'Bodoni Moda';src:url('../assets/fonts/Bodoni-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Bodoni Moda';src:url('../assets/fonts/Bodoni-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Pinyon Script';src:url('../assets/fonts/pinyon.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+
+:root{
+  --sans:'Pretendard Variable',Pretendard,system-ui,-apple-system,sans-serif;
+  --display:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --serif:'Bodoni Moda',Didot,'Times New Roman',serif;
+  --script:'Pinyon Script','Great Vibes',cursive;
+  --mono:'DM Mono',ui-monospace,monospace;
+
+  --cream:#EFE9DC; --cream-2:#F7F1E4; --cream-3:#E2D8C3;
+  --forest:#163C1B; --forest-2:#0E2A15;
+  --crimson:#8F0E1C; --crimson-2:#6E0A15;
+  --gold:#C6A065; --gold-lt:#E3C892;
+  --ink:#1B2A1F;
+  --plate-cream:none; --plate-noel:none;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:var(--sans);background:#0B0C0E;color:var(--ink);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow:hidden;
+}
+.app{
+  position:relative;z-index:1;width:100%;max-width:100vw;
+  height:100dvh;max-height:100dvh;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto minmax(0,1fr) auto;
+  padding-top:env(safe-area-inset-top);
+}
+
+/* ================= TOP BAR ================= */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px 6px;color:#EDE3D0}
+.mast{
+  font-family:var(--mono);font-size:7.4px;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(237,227,208,.72);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.switch{display:flex;gap:4px;flex:0 0 auto}
+.switch button{
+  appearance:none;border:1px solid rgba(237,227,208,.22);background:transparent;
+  color:rgba(237,227,208,.6);font-family:var(--mono);font-size:7.5px;letter-spacing:.12em;
+  padding:5px 7px;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap;
+  transition:border-color .25s,color .25s,background .25s;
+}
+.switch button[aria-pressed="true"]{color:#12100C;background:#E9DCC3;border-color:#E9DCC3}
+
+/* ================= STAGE ================= */
+.stage{position:relative;min-height:0;min-width:0;overflow:hidden}
+.poster{position:absolute;inset:0 10px 15px;overflow:hidden;isolation:isolate}
+.poster.off{display:none}
+
+/* ---------- I · DAYDREAM (ivory gallery poster) ---------- */
+.pa{background:var(--cream);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.pa::before{ /* paper fibre */
+  content:"";position:absolute;inset:0;z-index:6;pointer-events:none;opacity:.42;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='.26'/></svg>");
+}
+.pa::after{ /* paper edge */
+  content:"";position:absolute;inset:0;z-index:5;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(70,58,36,.14), inset 0 0 30px rgba(90,74,44,.10);
+}
+.pa .edge{
+  position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;
+  padding:9px 18px 0;z-index:7;font-family:var(--mono);font-size:6.4px;letter-spacing:.22em;
+  color:rgba(50,42,28,.55);text-transform:uppercase;
+}
+.pa-head{position:absolute;left:0;right:0;top:30px;z-index:4;text-align:center;pointer-events:none}
+.pa-kicker{
+  display:block;font-family:var(--mono);font-size:6.2px;letter-spacing:.3em;
+  color:rgba(45,60,36,.62);text-transform:uppercase;padding-left:.3em;
+}
+.pa-lock{position:relative;height:100px;margin-top:2px}
+.pa-script{
+  position:absolute;left:0;right:0;top:0;font-family:var(--script);font-size:66px;line-height:.9;
+  color:#163C1B;
+}
+.pa-serif{
+  position:absolute;left:0;right:0;top:35px;
+  font-family:var(--serif);font-weight:400;font-size:55px;line-height:.9;letter-spacing:.015em;
+  color:#163C1B;transform:scaleX(.80);transform-origin:50% 50%;
+}
+.pa-side{
+  position:absolute;left:9px;top:47%;z-index:4;pointer-events:none;
+  transform:rotate(-90deg);transform-origin:0 0;
+  font-family:var(--display);font-style:italic;font-size:9.4px;letter-spacing:.14em;
+  color:rgba(24,58,30,.5);white-space:nowrap;
+}
+.pa .treewrap{z-index:2;width:118%;bottom:44px}
+.pa-foot{position:absolute;left:0;right:0;bottom:11px;z-index:4;text-align:center;pointer-events:none}
+.pa-line{
+  display:block;font-family:var(--display);font-style:italic;font-size:10.5px;
+  color:rgba(24,58,30,.72);letter-spacing:.02em;
+}
+.pa-foot .stamp-line{
+  display:block;font-family:var(--mono);font-size:5.8px;letter-spacing:.2em;margin-top:3px;
+  color:rgba(50,42,28,.5);
+}
+/* corner stamp */
+.pa-stamp{position:absolute;right:9px;top:auto;bottom:56px;width:44px;height:53px;z-index:8;transform:rotate(6deg);
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.16));opacity:.92}
+
+/* ---------- II · NOEL DE DAYDREAM (deep fir + satin ribbon) ---------- */
+.pb{
+  background:
+    radial-gradient(115% 74% at 50% 12%, #A8162A 0%, #8F0E1C 42%, #5A0710 100%);
+  box-shadow:0 18px 44px rgba(0,0,0,.5);
+}
+.pb::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.42;mix-blend-mode:soft-light;
+  background:var(--plate-noel) center/cover no-repeat;
+}
+.pb::after{
+  content:"";position:absolute;inset:0;z-index:5;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='150' height='150' filter='url(%23n)' opacity='.2'/></svg>");
+  opacity:.26;mix-blend-mode:overlay;
+}
+.pb-dim{
+  position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:
+    radial-gradient(80% 34% at 50% 2%, rgba(6,16,10,.88), rgba(6,16,10,.42) 52%, rgba(6,16,10,0) 78%),
+    linear-gradient(180deg, rgba(8,18,10,.34) 0%, rgba(8,18,10,0) 36%, rgba(8,18,10,.10) 62%, rgba(8,18,10,.66) 100%);
+}
+.pb .treewrap{width:119%;bottom:-6px;z-index:1}
+.pb-top{
+  position:absolute;left:0;right:0;top:0;z-index:7;display:flex;justify-content:space-between;
+  padding:9px 18px 0;font-family:var(--mono);font-size:6.2px;letter-spacing:.22em;
+  color:rgba(250,236,214,.74);text-transform:uppercase;
+}
+.pb-head{display:block;position:absolute;left:0;right:0;top:32px;z-index:4;text-align:center;pointer-events:none}
+.pb-lock{display:block;position:relative;height:104px;margin-top:3px}
+.pb-script{
+  position:absolute;left:0;right:0;top:0;font-family:var(--script);font-size:48px;line-height:.92;
+  color:#F8EEDC;text-shadow:0 2px 18px rgba(20,4,8,.55);
+}
+.pb-serif{
+  position:absolute;left:0;right:0;top:40px;
+  font-family:var(--serif);font-weight:400;font-size:50px;line-height:.92;letter-spacing:.02em;
+  color:#F8EEDC;transform:scaleX(.80);transform-origin:50% 50%;
+  text-shadow:0 2px 22px rgba(20,4,8,.6),0 1px 2px rgba(20,4,8,.4);
+}
+.pb-sub{
+  display:block;font-family:var(--mono);font-size:5.9px;letter-spacing:.26em;
+  color:rgba(250,238,214,.66);text-transform:uppercase;margin-top:5px;padding-left:.26em;
+}
+.pb-bottom{position:absolute;left:0;right:0;bottom:28px;z-index:4;text-align:center;pointer-events:none}
+.pb-bottom .seal-2026{
+  display:block;font-family:var(--display);font-size:27px;letter-spacing:.2em;padding-left:.2em;
+  color:#FAEEDA;text-shadow:0 2px 18px rgba(40,0,6,.6);
+}
+.pb-bottom .sub{
+  display:block;font-family:var(--mono);font-size:5.9px;letter-spacing:.24em;margin-top:3px;
+  color:rgba(250,238,214,.7);
+}
+.pb-stamp{position:absolute;right:9px;bottom:84px;width:44px;height:53px;z-index:8;transform:rotate(-6deg);
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.35));opacity:.95}
+
+/* ---------- TREE WRAP (image + anchors) ---------- */
+.treewrap{position:absolute;left:50%;transform:translateX(-50%);pointer-events:none}
+.treewrap img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 26px rgba(0,0,0,.28))}
+.pb .treewrap img{filter:drop-shadow(0 18px 30px rgba(0,0,0,.42))}
+.seals{position:absolute;inset:0;z-index:3;pointer-events:none}
+
+/* ---------- SEAL STICKERS ON TREE (tappable) ---------- */
+.seal{
+  position:absolute;width:34px;transform:translate(-50%,-50%) rotate(var(--rot,0deg));
+  transform-origin:50% 50%;opacity:0;will-change:transform,opacity;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));
+  pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  border:0;background:transparent;padding:0;
+}
+.seal::after{ /* bigger hit area without changing the visual */
+  content:"";position:absolute;left:50%;top:50%;width:44px;height:52px;transform:translate(-50%,-50%);
+}
+.seal:focus-visible{outline:1px solid rgba(255,244,214,.9);outline-offset:2px}
+.seal.in{animation:press .58s cubic-bezier(.22,1.2,.36,1) forwards}
+.seal svg{display:block;width:100%;height:auto;pointer-events:none}
+@keyframes press{
+  0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1.55)}
+  45%{opacity:1}
+  100%{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1)}
+}
+.seal.tap{animation:tapPulse .5s ease-out}
+@keyframes tapPulse{
+  0%{transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1)}
+  40%{transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1.22)}
+  100%{transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1)}
+}
+.seal .flash{
+  position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,238,196,.9),rgba(255,220,150,0) 66%);
+  opacity:0;animation:flash .85s ease-out forwards;
+}
+@keyframes flash{0%{opacity:.95;transform:scale(.35)}70%{opacity:.5}100%{opacity:0;transform:scale(1.25)}}
+
+/* ---------- HINT ---------- */
+.hint{
+  position:absolute;left:0;right:0;bottom:2px;z-index:9;text-align:center;
+  font-family:var(--mono);font-size:6.2px;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(237,227,208,.5);transition:opacity .5s ease;pointer-events:none;
+}
+.hint.off{opacity:0}
+
+/* ---------- LYRIC CARD ---------- */
+.lyric{
+  position:absolute;left:20px;right:20px;bottom:12px;z-index:20;
+  background:var(--cream-2);color:#22301F;border:1px solid rgba(60,48,26,.22);
+  padding:11px 14px 10px;box-shadow:0 16px 34px rgba(0,0,0,.42);
+  transform:translateY(12px);opacity:0;pointer-events:none;
+  transition:transform .38s cubic-bezier(.2,.9,.3,1),opacity .3s ease;
+}
+.lyric.show{transform:none;opacity:1;pointer-events:auto}
+.lyric .lhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.lyric .lno{font-family:var(--mono);font-size:7px;letter-spacing:.24em;color:#8A6B33;text-transform:uppercase}
+.lyric .ltitle{font-family:var(--serif);font-size:15px;letter-spacing:.01em;margin-top:2px}
+.lyric blockquote{
+  margin:7px 0 0;padding-left:9px;border-left:1px solid rgba(60,48,26,.24);
+  font-family:var(--sans);font-weight:300;font-size:12.5px;line-height:1.62;color:#2A3627;
+  word-break:keep-all;
+}
+.lyric .lfoot{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.lyric .lfoot span{font-family:var(--mono);font-size:7px;letter-spacing:.16em;color:#8C8269}
+.lyric .lfoot button{
+  appearance:none;border:0;background:transparent;color:#8A6B33;cursor:pointer;
+  font-family:var(--mono);font-size:7px;letter-spacing:.14em;padding:3px 0;
+}
+.lyric .lclose{
+  position:absolute;top:8px;right:9px;width:22px;height:22px;border:0;background:transparent;
+  color:rgba(60,48,26,.5);font-size:12px;line-height:1;cursor:pointer;
+}
+
+/* ================= PALETTE / RAIL ================= */
+.palette{min-width:0;max-width:100%;padding-top:2px}
+.phead{display:flex;justify-content:space-between;align-items:baseline;padding:0 16px 6px}
+.phead span{font-family:var(--mono);font-size:7px;letter-spacing:.26em;text-transform:uppercase;color:rgba(237,227,208,.5)}
+.phead b{font-family:var(--mono);font-weight:400;font-size:8px;letter-spacing:.16em;color:var(--gold-lt)}
+.rail{
+  display:flex;gap:9px;overflow-x:auto;overflow-y:hidden;min-width:0;max-width:100%;
+  padding:0 14px 8px;scroll-snap-type:x proximity;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.rail::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;scroll-snap-align:start;appearance:none;border:0;background:transparent;
+  width:56px;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  display:flex;flex-direction:column;align-items:center;gap:4px;opacity:.5;
+  transition:opacity .28s,transform .16s;
+}
+.chip:active{transform:translateY(1px)}
+.chip.on{opacity:1}
+.chip .cseal{width:32px;height:39px;display:block}
+.chip .cseal svg{display:block;width:100%;height:auto}
+.chip .cname{
+  display:block;font-family:var(--mono);font-size:6.4px;letter-spacing:.06em;text-transform:uppercase;
+  color:rgba(237,227,208,.72);width:100%;text-align:center;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+/* ================= ACTION BAR ================= */
+.bar{display:flex;align-items:center;gap:8px;padding:6px 14px calc(12px + env(safe-area-inset-bottom))}
+.bar .msg{flex:1;min-width:0}
+.bar .msg b{display:block;font-family:var(--mono);font-weight:400;font-size:8px;letter-spacing:.2em;color:#EDE3D0}
+.bar .msg span{
+  display:block;font-family:var(--mono);font-size:6.6px;letter-spacing:.14em;
+  color:rgba(237,227,208,.45);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.bar button{appearance:none;cursor:pointer;font-family:var(--mono);letter-spacing:.14em;-webkit-tap-highlight-color:transparent}
+.ghost{
+  border:1px solid rgba(237,227,208,.26);background:transparent;color:rgba(237,227,208,.8);
+  font-size:8px;padding:9px 10px;transition:opacity .3s,border-color .3s;
+}
+.ghost[disabled]{opacity:.3;pointer-events:none}
+.primary{
+  border:0;background:var(--gold-lt);color:#1A1710;font-size:8.5px;padding:11px 12px;
+  transition:opacity .3s,transform .12s;
+}
+.primary:active{transform:scale(.98)}
+.primary[disabled]{opacity:.26;pointer-events:none}
+
+/* ================= MODAL ================= */
+.modal{position:fixed;inset:0;z-index:60;display:flex;align-items:stretch;justify-content:center}
+.modal[hidden]{display:none}
+.modal .scrim{position:absolute;inset:0;background:rgba(8,8,10,.7);opacity:0;transition:opacity .35s}
+.modal.open .scrim{opacity:1}
+.sheet{
+  position:relative;width:100%;max-width:430px;margin:0 auto;background:#141414;color:#EDE3D0;
+  display:flex;flex-direction:column;transform:translateY(16px);opacity:0;
+  transition:transform .4s cubic-bezier(.2,.9,.3,1),opacity .3s;overflow:hidden;
+}
+.modal.open .sheet{transform:none;opacity:1}
+.shead{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 8px}
+.shead b{font-family:var(--mono);font-weight:400;font-size:8px;letter-spacing:.22em;color:var(--gold-lt)}
+.shead button{border:0;background:transparent;color:rgba(237,227,208,.6);font-size:16px;cursor:pointer;line-height:1;padding:6px}
+.sbody{flex:1;overflow-y:auto;padding:2px 18px 16px;-webkit-overflow-scrolling:touch}
+.pvwrap{border:1px solid rgba(237,227,208,.16);background:#000}
+.pvwrap canvas{display:block;width:100%;height:auto}
+.sfoot{padding:10px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid rgba(237,227,208,.14);display:flex;gap:8px;align-items:center}
+.sfoot .note{flex:1;font-family:var(--mono);font-size:6.4px;letter-spacing:.06em;color:rgba(237,227,208,.45);line-height:1.7}
+.picker{margin:12px 0 4px}
+.picker .plabel{font-family:var(--mono);font-size:6.6px;letter-spacing:.22em;color:rgba(237,227,208,.45);margin-bottom:6px}
+.picker .prow{display:flex;flex-wrap:wrap;gap:4px}
+.pchip{
+  appearance:none;border:1px solid rgba(237,227,208,.2);background:transparent;color:rgba(237,227,208,.7);
+  font-family:var(--serif);font-size:11px;padding:4px 7px;cursor:pointer;letter-spacing:.01em;
+}
+.pchip[aria-pressed="true"]{border-color:var(--gold-lt);color:#141414;background:var(--gold-lt)}
+
+.toast{
+  position:fixed;left:50%;bottom:120px;transform:translate(-50%,8px);z-index:70;
+  background:#EDE3D0;color:#141414;font-family:var(--mono);font-size:8px;letter-spacing:.14em;
+  padding:9px 13px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  max-width:290px;text-align:center;line-height:1.6;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  .seal{animation:none!important;opacity:1}
+  .seal .flash{display:none}
+}
+@media (max-height:780px){
+  .pa-lock{height:88px}
+  .pa-script{font-size:57px}
+  .pa-serif{font-size:47px;top:31px}
+  .pb-lock{height:96px}
+  .pb-script{font-size:43px}
+  .pb-serif{font-size:45px;top:37px}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+
+  <header class="top">
+    <span class="mast">DAYDREAM : Christmas Seal</span>
+    <div class="switch" role="group" aria-label="Concept">
+      <button type="button" data-concept="reverie" aria-pressed="true">I · Daydream</button>
+      <button type="button" data-concept="noel" aria-pressed="false">II · Noel</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+
+    <!-- ============ CONCEPT I · DAYDREAM ============ -->
+    <section class="poster pa" id="posterA" aria-label="Daydream : Haneum">
+      <div class="edge"><span>2026</span><span>Seal No. 01</span></div>
+
+      <div class="pa-head">
+        <span class="pa-kicker">Jang Haneum · The 2nd EP</span>
+        <h1 class="pa-lock" aria-label="Daydream">
+          <span class="pa-script" aria-hidden="true">Day</span>
+          <span class="pa-serif" aria-hidden="true">DREAM</span>
+        </h1>
+      </div>
+      <p class="pa-side">close your eyes · just like magic</p>
+
+      <div class="treewrap" id="wrapA">
+        <img id="treeA" alt="A tall fir tree glowing with tiny warm lights" />
+        <div class="seals" id="sealsA"></div>
+      </div>
+
+      <div class="pa-foot">
+        <span class="pa-line">welcome to my daydream</span>
+        <span class="stamp-line">Nine Tracks · Christmas Seal 2026</span>
+      </div>
+      <div class="pa-stamp" id="stampA"></div>
+    </section>
+
+    <!-- ============ CONCEPT II · NOEL DE DAYDREAM ============ -->
+    <section class="poster pb off" id="posterB" aria-label="Noel de Daydream : Seal 2026">
+      <div class="treewrap" id="wrapB">
+        <img id="treeB" alt="A fir tree dressed with a satin ribbon, red and gold baubles" />
+        <div class="seals" id="sealsB"></div>
+      </div>
+      <div class="pb-dim"></div>
+
+      <div class="pb-top"><span>Seal 2026 · Seoul</span><span>The 2nd EP · Nine Tracks</span></div>
+      <div class="pb-head">
+        <span class="pb-lock">
+          <span class="pb-script" aria-hidden="true">Noel de</span>
+          <span class="pb-serif" aria-hidden="true">DAYDREAM</span>
+        </span>
+      </div>
+      <div class="pb-bottom">
+        <span class="seal-2026">SEAL 2026</span>
+        <span class="sub">NINE TRACKS · CHRISTMAS SEAL 2026</span>
+      </div>
+      <div class="pb-stamp" id="stampB"></div>
+    </section>
+
+    <div class="lyric" id="lyric" role="status" aria-live="polite">
+      <button class="lclose" id="lyricClose" aria-label="Close">✕</button>
+      <div class="lhead"><span class="lno" id="lno">TRACK 02 · DAYDREAM</span></div>
+      <p class="ltitle" id="ltitle">Daydream</p>
+      <blockquote id="lquote">하늘과 땅 경계에 있을게</blockquote>
+      <div class="lfoot">
+        <span id="lmusic">♪ MUSIC BOX</span>
+        <button type="button" id="replay">REPLAY ↺</button>
+      </div>
+    </div>
+
+    <p class="hint" id="hint">Tap a seal to hear its track</p>
+  </main>
+
+  <section class="palette" aria-label="Nine songs">
+    <div class="phead"><span>The Nine Seals</span><b id="count">0 / 9</b></div>
+    <div class="rail" id="rail"></div>
+  </section>
+
+  <footer class="bar">
+    <div class="msg"><b id="msgTop">0 / 9 SEALED</b><span id="msgSub">Nine tracks, one daydream</span></div>
+    <button type="button" class="ghost" id="fillBtn">PLAY ALL</button>
+    <button type="button" class="primary" id="saveBtn" disabled>SAVE POSTCARD</button>
+  </footer>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="scrim" id="scrim"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Year-end postcard">
+    <div class="shead"><b>DAYDREAM POSTCARD · 1080 × 1440</b><button type="button" id="modalX" aria-label="Close">✕</button></div>
+    <div class="sbody">
+      <div class="pvwrap"><canvas id="postcard" width="1080" height="1440"></canvas></div>
+      <div class="picker">
+        <p class="plabel">THIS YEAR'S LINE</p>
+        <div class="prow" id="prow"></div>
+      </div>
+    </div>
+    <div class="sfoot">
+      <p class="note">On iPhone, press and hold the image to save it to Photos.<br>Fan-made · Lyrics © ES NATION</p>
+      <button type="button" class="primary" id="dlBtn">SAVE PNG</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   DATA — official [DAYDREAM] lyrics (quoted as-is, Korean kept)
+   ========================================================= */
+const TRACKS = [
+  {no:'01', title:'Imagine', kind:'star',
+   quote:['I still Imagine','My love just Imagine'], ko:'너는 저 멀리서 왔구나',
+   rot:-7, size:31, bpm:76, bass:[53,53,48,55],
+   mel:[[77,1],[81,1],[84,1],[81,1],[82,1.5],[81,.5],[79,1],[77,1],[76,1],[79,1],[81,1.5],[84,.5],[82,2],[79,2]]},
+  {no:'02', title:'Daydream', kind:'moon',
+   quote:['하늘과 땅 경계에 있을게'], ko:'세상의 피를 좀 닦아줘',
+   rot:5, size:33, bpm:72, bass:[45,45,50,52],
+   mel:[[69,1],[72,1],[76,1],[72,1],[77,1],[76,1],[72,1],[69,1],[71,1],[74,1],[79,1],[74,1],[76,2],[72,2]]},
+  {no:'03', title:'Kingdom come', kind:'crown',
+   quote:['길이 조금 아프다면 조금 쉬어도 되니까','너의 내일을 바라봐'], ko:'젊음은 여름에 눈꽃을 흩날려',
+   rot:-4, size:32, bpm:84, bass:[48,48,53,55],
+   mel:[[72,.5],[74,.5],[76,.5],[79,.5],[84,2],[81,1],[79,1],[76,1],[74,1],[76,.5],[79,.5],[81,.5],[84,.5],[86,2],[84,2]]},
+  {no:'04', title:'WANNA', kind:'bolt',
+   quote:['답은 네 안에 있어','네 맘은 네가 지켜'], ko:'Who you wannabe tonight',
+   rot:8, size:31, bpm:92, bass:[52,52,55,50],
+   mel:[[76,.5],[76,.5],[79,.5],[76,.5],[74,2],[76,.5],[79,.5],[81,.5],[83,.5],[84,2],[83,1],[81,1],[79,1],[76,1],[79,2],[74,2]]},
+  {no:'05', title:'Hélas', kind:'drop',
+   quote:['What do we live for?','Why do we live?'], ko:'서로의 상처를 먹고 사는 세상',
+   rot:-6, size:32, bpm:64, bass:[50,45,48,43],
+   mel:[[74,2],[69,2],[72,2],[65,2],[74,1],[77,1],[76,1],[74,1],[69,4]]},
+  {no:'06', title:'Only 1', kind:'flame',
+   quote:['숨겨진 길을 찾아 함께 우린 light the way'], ko:'네 마음속에 불꽃을 내가 지킬게',
+   rot:6, size:33, bpm:80, bass:[55,55,50,48],
+   mel:[[79,1],[83,1],[86,1],[83,1],[81,2],[79,2],[78,1],[79,1],[81,1],[83,1],[86,4]]},
+  {no:'07', title:'Imperfect', kind:'feather',
+   quote:['잠시 눈을 감고 내일의 널 그려봐'], ko:'I cannot be you, I am only me',
+   rot:-8, size:31, bpm:70, bass:[46,46,51,53],
+   mel:[[77,1],[82,1],[84,1],[82,1],[81,1.5],[79,.5],[77,1],[74,1],[75,1],[77,1],[79,1],[82,1],[81,4]]},
+  {no:'08', title:'After the dream', kind:'lantern',
+   quote:['너가 있어 세상은 빛나는 거야','너는 너의 이유를 아니까'], ko:'일곱 번 넘어져도',
+   rot:5, size:32, bpm:68, bass:[48,48,43,46],
+   mel:[[75,1],[72,1],[75,1],[79,1],[77,2],[75,2],[72,1],[70,1],[72,1],[75,1],[74,4]]},
+  {no:'09', title:'Midsummer Night', kind:'butterfly',
+   quote:['한여름 밤에 꿈을 꿨어','이루지 못할 나의 백일몽','그대들의 웃음소리가 꿈을 현실로'], ko:'이제 난 날아가는 법을 알아',
+   rot:-5, size:33, bpm:78, bass:[57,57,52,50],
+   mel:[[81,.5],[85,.5],[88,.5],[85,.5],[84,2],[81,.5],[84,.5],[88,.5],[91,.5],[88,2],[86,1],[85,1],[81,1],[78,1],[81,4]]}
+];
+
+/* anchor points inside the tree images (0..1 of the image box) */
+const ANCHORS = {
+  reverie:[[0.461,0.2162],[0.5561,0.3004],[0.4303,0.3847],[0.5833,0.4696],[0.397,0.5539],
+           [0.6,0.6388],[0.3597,0.7231],[0.6276,0.8073],[0.3606,0.8736]],
+  noel:[[0.4569,0.2023],[0.563,0.2914],[0.4213,0.3805],[0.5944,0.4696],[0.4227,0.5594],
+        [0.6353,0.6485],[0.3612,0.7376],[0.6571,0.8267],[0.336,0.8957]]
+};
+
+/* =========================================================
+   MOTIFS (line art, drawn inside each seal)
+   ========================================================= */
+const SYMBOLS = {
+  star:'M0,-13 C1.3,-4.3 4.3,-1.3 13,0 C4.3,1.3 1.3,4.3 0,13 C-1.3,4.3 -4.3,1.3 -13,0 C-4.3,-1.3 -1.3,-4.3 0,-13 Z',
+  moon:'M5.6,-12 A12,12 0 1 0 5.6,12 A9.9,9.9 0 1 1 5.6,-12 Z',
+  crown:'M-12.5,8.6 L-12.5,-5.2 L-5.6,2.2 L0,-10.8 L5.6,2.2 L12.5,-5.2 L12.5,8.6 Z',
+  bolt:'M2.2,-13 L-7.8,2.2 L-1.3,2.2 L-3.4,13 L7.8,-2.6 L1.3,-2.6 Z',
+  drop:'M0,-13 C5.6,-5.6 10.4,0 10.4,6 A10.4,10.4 0 0 1 -10.4,6 C-10.4,0 -5.6,-5.6 0,-13 Z',
+  flame:'M0,-13.8 C5.6,-6 9.9,-1.7 9.9,4.8 A9.9,9.9 0 0 1 -9.9,4.8 C-9.9,-.4 -5.6,-4.3 -2.6,-9.9 C-1.9,-6.5 -.3,-3.9 1.6,-2.8 C2.4,-6 1.9,-9.9 0,-13.8 Z',
+  feather:'M0,-13.8 C7.8,-7.8 9.9,1.7 3.4,10.8 L0,13.8 L-3.4,10.8 C-9.9,1.7 -7.8,-7.8 0,-13.8 Z',
+  lantern:'M-6,2.2 H6 M-5,-3.4 H5 V8 A3,3 0 0 1 2,11 H-2 A3,3 0 0 1 -5,8 Z M-3.4,-6.6 A3.4,3.4 0 0 1 3.4,-6.6 M0,-8.6 V-3.4',
+  butterfly:'M0,-6 C-11.2,-16.4 -17.2,-4.3 -5.2,3 C-13.8,7.8 -6.9,15.5 0,6.5 C6.9,15.5 13.8,7.8 5.2,3 C17.2,-4.3 11.2,-16.4 0,-6 Z'
+};
+
+/* =========================================================
+   SEAL GEOMETRY — perforated stamp path (shared by SVG & canvas)
+   ========================================================= */
+function sealPath(w,h,r){
+  const nx = Math.max(3, Math.round(w/(r*2)));
+  const ny = Math.max(4, Math.round(h/(r*2)));
+  const sx = w/nx, sy = h/ny;
+  let d = `M0,0`;
+  for(let i=0;i<nx;i++) d += ` q${(sx/2).toFixed(2)},${(sx*0.58).toFixed(2)} ${sx.toFixed(2)},0`;
+  for(let i=0;i<ny;i++) d += ` q${(-sy*0.58).toFixed(2)},${(sy/2).toFixed(2)} 0,${sy.toFixed(2)}`;
+  for(let i=0;i<nx;i++) d += ` q${(-sx/2).toFixed(2)},${(-sx*0.58).toFixed(2)} ${(-sx).toFixed(2)},0`;
+  for(let i=0;i<ny;i++) d += ` q${(sy*0.58).toFixed(2)},${(-sy/2).toFixed(2)} 0,${(-sy).toFixed(2)}`;
+  return d + ' Z';
+}
+
+function sealMarkup(t, concept){
+  const W=48, H=58, d = sealPath(W,H,4.2);
+  const paper = concept==='noel' ? '#F7EFDF' : '#F6EDDA';
+  const ink   = concept==='noel' ? '#8F0E1C' : '#163C1B';
+  const gold  = '#A8863F';
+  return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
+    <path d="${d}" fill="${paper}"/>
+    <path d="${d}" fill="none" stroke="${gold}" stroke-width=".45" opacity=".8"/>
+    <rect x="6.5" y="7" width="${W-13}" height="${H-15}" fill="none" stroke="${ink}" stroke-width=".4" opacity=".28"/>
+    <g transform="translate(${W/2},${H/2 - 2}) scale(.62)">
+      <path d="${SYMBOLS[t.kind]}" fill="none" stroke="${ink}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="${W/2}" y="${H-9}" text-anchor="middle" font-family="DM Mono,monospace" font-size="6.4"
+      letter-spacing="1" fill="${ink}" opacity=".78">${t.no}</text>
+  </svg>`;
+}
+
+function stampMarkup(concept){
+  const W=50, H=60, d=sealPath(W,H,4.4);
+  const paper = concept==='noel' ? '#F5EBD6' : '#F7F0E1';
+  const ink   = concept==='noel' ? '#8F0E1C' : '#163C1B';
+  const gold  = '#A8863F';
+  return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
+    <path d="${d}" fill="${paper}"/>
+    <path d="${d}" fill="none" stroke="${gold}" stroke-width=".4" opacity=".75"/>
+    <rect x="6" y="6.5" width="${W-12}" height="${H-13}" fill="none" stroke="${ink}" stroke-width=".35" opacity=".35"/>
+    <g transform="translate(${W/2},${H/2-4}) scale(.52)">
+      <path d="${SYMBOLS.star}" fill="none" stroke="${ink}" stroke-width="1.4"/>
+    </g>
+    <text x="${W/2}" y="${H-15}" text-anchor="middle" font-family="DM Mono,monospace" font-size="4.4"
+      letter-spacing=".6" fill="${ink}" opacity=".8">HANEUM</text>
+    <text x="${W/2}" y="${H-8}" text-anchor="middle" font-family="DM Mono,monospace" font-size="4.8"
+      letter-spacing=".8" fill="${ink}" opacity=".95">2026</text>
+  </svg>`;
+}
+
+/* =========================================================
+   STATE
+   ========================================================= */
+const state = {concept:'reverie', hung:new Set(), current:null, lyricOf:null, playing:null};
+
+const rail = document.getElementById('rail');
+const lyricEl = document.getElementById('lyric');
+const countEl = document.getElementById('count');
+const saveBtn = document.getElementById('saveBtn');
+const fillBtn = document.getElementById('fillBtn');
+const hintEl = document.getElementById('hint');
+
+function posterEl(){ return state.concept==='reverie' ? document.getElementById('posterA') : document.getElementById('posterB'); }
+function sealsEl(){ return state.concept==='reverie' ? document.getElementById('sealsA') : document.getElementById('sealsB'); }
+
+/* ---------- rail ---------- */
+function buildRail(){
+  rail.innerHTML = TRACKS.map(t=>`
+    <button type="button" class="chip" data-no="${t.no}" aria-pressed="false" aria-label="Seal ${t.no} ${t.title}">
+      <span class="cseal">${sealMarkup(t, state.concept)}</span>
+      <span class="cname">${t.title}</span>
+    </button>`).join('');
+  rail.querySelectorAll('.chip').forEach(btn=>{
+    btn.addEventListener('click', ()=>toggleTrack(btn.dataset.no));
+  });
+}
+
+/* ---------- sticking a seal on the tree ---------- */
+function stickSeal(i){
+  const t = TRACKS[i];
+  const host = sealsEl();
+  if(host.querySelector(`.seal[data-no="${t.no}"]`)) return;
+  const [x,y] = ANCHORS[state.concept][i];
+  const el = document.createElement('button');
+  el.type = 'button';
+  el.className='seal';
+  el.dataset.no = t.no;
+  el.setAttribute('aria-label', `Track ${t.no} ${t.title} — play`);
+  el.style.left = (x*100).toFixed(2)+'%';
+  el.style.top  = (y*100).toFixed(2)+'%';
+  el.style.width = ((t.size||32)*(state.concept==='reverie'?0.74:0.88)).toFixed(1)+'px';
+  el.style.setProperty('--rot', (t.rot||0)+'deg');
+  el.innerHTML = sealMarkup(t, state.concept) + '<span class="flash"></span>';
+  /* tapping a seal already on the tree replays its lyric card + music box */
+  el.addEventListener('click', (e)=>{ e.stopPropagation(); openSeal(t.no); });
+  host.appendChild(el);
+  requestAnimationFrame(()=> el.classList.add('in'));
+  setTimeout(()=>{ const f=el.querySelector('.flash'); if(f) f.remove(); }, 900);
+}
+
+function openSeal(no){
+  const i = TRACKS.findIndex(t=>t.no===no);
+  if(i<0) return;
+  state.current = no;
+  const el = sealsEl().querySelector(`.seal[data-no="${no}"]`);
+  if(el){ el.classList.remove('tap'); void el.offsetWidth; el.classList.add('tap'); }
+  ping(i);
+  playTrack(i);
+  showLyric(i,true);
+  hintEl.classList.add('off');
+}
+
+function clearSeals(){
+  document.querySelectorAll('.seals').forEach(s=>{ s.innerHTML=''; });
+}
+
+function toggleTrack(no){
+  const i = TRACKS.findIndex(t=>t.no===no);
+  if(i<0) return;
+  if(state.hung.has(no)){ openSeal(no); return; }
+  state.hung.add(no);
+  state.current = no;
+  stickSeal(i);
+  refreshState();
+  ping(i);
+  playTrack(i);
+  showLyric(i,true);
+  hintEl.classList.add('off');
+  if(state.hung.size===9){
+    posterEl().classList.add('done');
+    setTimeout(()=>toast('All nine seals are on — save your postcard'), 850);
+  }
+}
+
+function refreshState(){
+  const n = state.hung.size;
+  countEl.textContent = n + ' / 9';
+  document.getElementById('msgTop').textContent = n + ' / 9 SEALED';
+  document.getElementById('msgSub').textContent =
+    n===9 ? 'Daydream complete'
+    : n===0 ? 'Nine tracks, one daydream'
+    : 'Empty branches ' + (9-n);
+  saveBtn.disabled = n<9;
+  fillBtn.disabled = n===9;
+  rail.querySelectorAll('.chip').forEach(c=>{
+    const on = state.hung.has(c.dataset.no);
+    c.setAttribute('aria-pressed', on?'true':'false');
+    c.classList.toggle('on', on);
+  });
+}
+
+/* ---------- lyric card ---------- */
+function showLyric(i, fresh){
+  const t = TRACKS[i];
+  state.lyricOf = t.no;
+  document.getElementById('lno').textContent = 'TRACK ' + t.no + ' · ' + t.title.toUpperCase();
+  document.getElementById('ltitle').textContent = t.title;
+  document.getElementById('lquote').innerHTML = t.quote.map(escapeHtml).join('<br>');
+  document.getElementById('lmusic').textContent = fresh ? '♪ MUSIC BOX PLAYING' : '♪ MUSIC BOX';
+  lyricEl.classList.add('show');
+  clearTimeout(showLyric._t);
+  showLyric._t = setTimeout(()=>lyricEl.classList.remove('show'), 9000);
+}
+function escapeHtml(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+document.getElementById('lyricClose').addEventListener('click',()=>lyricEl.classList.remove('show'));
+document.getElementById('replay').addEventListener('click',()=>{
+  const i = TRACKS.findIndex(t=>t.no===state.lyricOf);
+  if(i>=0) playTrack(i);
+  document.getElementById('lmusic').textContent = '♪ MUSIC BOX PLAYING';
+});
+
+fillBtn.addEventListener('click',()=>{
+  TRACKS.forEach((t,i)=>{
+    if(state.hung.has(t.no)) return;
+    setTimeout(()=>{
+      state.hung.add(t.no);
+      stickSeal(i); refreshState(); ping(i);
+      if(i===TRACKS.length-1){ showLyric(i,true); posterEl().classList.add('done'); }
+    }, i*150);
+  });
+  setTimeout(()=>{ if(state.hung.size===9) toast('All nine seals are on — save your postcard'); }, 1500);
+});
+
+/* ---------- concept switch ---------- */
+document.querySelectorAll('.switch button').forEach(b=>{
+  b.addEventListener('click',()=>setConcept(b.dataset.concept));
+});
+function setConcept(name){
+  if(name===state.concept) return;
+  state.concept = name;
+  document.documentElement.dataset.concept = name;
+  document.querySelectorAll('.switch button').forEach(b=>{
+    b.setAttribute('aria-pressed', String(b.dataset.concept===name));
+  });
+  document.getElementById('posterA').classList.toggle('off', name!=='reverie');
+  document.getElementById('posterB').classList.toggle('off', name!=='noel');
+  posterEl().classList.toggle('done', state.hung.size===9);
+  clearSeals();
+  TRACKS.forEach((t,i)=>{ if(state.hung.has(t.no)) stickSeal(i); });
+  buildRail();
+  refreshState();
+  rail.querySelectorAll('.chip').forEach(c=>{
+    const on = state.hung.has(c.dataset.no);
+    c.setAttribute('aria-pressed', on?'true':'false');
+    c.classList.toggle('on', on);
+  });
+  if(!document.getElementById('modal').hidden) drawPostcard();
+}
+
+/* =========================================================
+   AUDIO — music box (self-composed motifs per track)
+   ========================================================= */
+let AC=null, master=null, wet=null, noiseBuf=null;
+function audioInit(){
+  if(AC) return;
+  AC = new (window.AudioContext||window.webkitAudioContext)();
+  master = AC.createGain(); master.gain.value = 0.85; master.connect(AC.destination);
+  const conv = AC.createConvolver();
+  const len = Math.floor(AC.sampleRate*1.6);
+  const ir = AC.createBuffer(2,len,AC.sampleRate);
+  for(let c=0;c<2;c++){
+    const d=ir.getChannelData(c);
+    for(let i=0;i<len;i++){ d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2)*.5; }
+  }
+  conv.buffer=ir;
+  wet=AC.createGain(); wet.gain.value=0.22; wet.connect(conv).connect(master);
+  const nl=Math.floor(AC.sampleRate*0.05); noiseBuf=AC.createBuffer(1,nl,AC.sampleRate);
+  const nd=noiseBuf.getChannelData(0);
+  for(let i=0;i<nl;i++) nd[i]=(Math.random()*2-1)*Math.pow(1-i/nl,7);
+}
+function mtof(m){ return 440*Math.pow(2,(m-69)/12); }
+function mbNote(t,freq,dur,vel=0.5,bus){
+  const g=AC.createGain();
+  g.gain.setValueAtTime(0,t);
+  g.gain.linearRampToValueAtTime(vel,t+0.008);
+  g.gain.exponentialRampToValueAtTime(0.0006,t+dur);
+  g.connect(bus);
+  [[1,1],[2,0.26],[3,0.13],[4.02,0.055],[5.4,0.02]].forEach(([m,a])=>{
+    const o=AC.createOscillator(); o.type='sine'; o.frequency.value=freq*m;
+    const gg=AC.createGain(); gg.gain.value=a; o.connect(gg); gg.connect(g);
+    o.start(t); o.stop(t+dur+0.06);
+  });
+  if(noiseBuf){
+    const n=AC.createBufferSource(); n.buffer=noiseBuf;
+    const hp=AC.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=3200;
+    const ng=AC.createGain(); ng.gain.value=0.045;
+    n.connect(hp); hp.connect(ng); ng.connect(g); n.start(t);
+  }
+}
+function playTrack(i){
+  audioInit();
+  if(AC.state==='suspended') AC.resume();
+  const t = TRACKS[i];
+  const now = AC.currentTime + 0.06;
+  if(state.playing){ try{ state.playing.gain.cancelScheduledValues(now); state.playing.gain.setTargetAtTime(0.0001, now, 0.12);}catch(e){} }
+  const bus = AC.createGain(); bus.gain.value=1; bus.connect(master); bus.connect(wet);
+  state.playing = bus;
+  const beat = 60/t.bpm;
+  let cursor = 0, bar = 0;
+  t.mel.forEach(([midi,d])=>{
+    if(Math.abs(cursor/4 - Math.round(cursor/4))<1e-6 && t.bass[bar]!==undefined){
+      mbNote(now+cursor*beat, mtof(t.bass[bar]-12), 2.6, 0.16, bus); bar++;
+    }
+    mbNote(now + cursor*beat, mtof(midi), Math.max(1.1, d*beat*1.5), 0.42, bus);
+    cursor += d;
+  });
+  const end = now + cursor*beat;
+  [0,4,7].forEach((iv,k)=> mbNote(end+0.1+k*0.06, mtof(84+iv), 2.2, 0.10, bus));
+}
+function ping(i){
+  audioInit();
+  if(AC.state==='suspended') AC.resume();
+  const now = AC.currentTime+0.02;
+  const bus = AC.createGain(); bus.gain.value=1; bus.connect(master); bus.connect(wet);
+  mbNote(now, mtof(100), 0.5, 0.10, bus);
+  mbNote(now+0.055, mtof(105), 0.7, 0.07, bus);
+}
+
+/* =========================================================
+   POSTCARD (1080 × 1440)
+   ========================================================= */
+const modal = document.getElementById('modal');
+const pc = document.getElementById('postcard');
+const pctx = pc.getContext('2d');
+let chosenLyric = null;
+
+saveBtn.addEventListener('click',()=>{
+  if(state.hung.size<9){ toast('Some branches are still empty'); return; }
+  openPostcard();
+});
+document.getElementById('modalX').addEventListener('click', closePostcard);
+document.getElementById('scrim').addEventListener('click', closePostcard);
+function openPostcard(){
+  modal.hidden=false;
+  requestAnimationFrame(()=>modal.classList.add('open'));
+  buildPicker();
+  drawPostcard();
+}
+function closePostcard(){
+  modal.classList.remove('open');
+  setTimeout(()=>{ modal.hidden=true; }, 340);
+}
+function buildPicker(){
+  const row = document.getElementById('prow');
+  const hung = TRACKS.filter(t=>state.hung.has(t.no));
+  if(!chosenLyric || !state.hung.has(chosenLyric)) chosenLyric = (hung[hung.length-1]||TRACKS[0]).no;
+  row.innerHTML = hung.map(t=>`<button type="button" class="pchip" data-no="${t.no}"
+    aria-pressed="${t.no===chosenLyric}">${t.title}</button>`).join('');
+  row.querySelectorAll('.pchip').forEach(b=>b.addEventListener('click',()=>{
+    chosenLyric=b.dataset.no; buildPicker(); drawPostcard();
+  }));
+}
+
+function tracked(ctx, text, x, y, tracking, align='center'){
+  const chars=[...text];
+  let total=0; chars.forEach(c=> total += ctx.measureText(c).width + tracking);
+  total -= tracking;
+  let cx = align==='left' ? x : align==='right' ? x-total : x - total/2;
+  const prev=ctx.textAlign; ctx.textAlign='left';
+  chars.forEach(c=>{ ctx.fillText(c,cx,y); cx += ctx.measureText(c).width + tracking; });
+  ctx.textAlign=prev;
+}
+
+/* a word set in the condensed didone (Bodoni) — canvas has no width axis, so squeeze it */
+function condensed(ctx, text, cx, y, size, sx, color){
+  ctx.save();
+  ctx.translate(cx, y); ctx.scale(sx, 1);
+  ctx.fillStyle=color; ctx.textAlign='center';
+  ctx.font='400 '+size+'px "Bodoni Moda", Didot, Georgia, serif';
+  ctx.fillText(text, 0, 0);
+  ctx.restore();
+}
+
+function drawTreeOn(ctx, img, cx, bottom, width){
+  if(!img || !img.width) return null;
+  const h = width * img.height / img.width;
+  ctx.drawImage(img, cx - width/2, bottom - h, width, h);
+  return {x:cx-width/2, y:bottom-h, w:width, h};
+}
+function drawSealOn(ctx, t, x, y, w, concept, rot){
+  const h = w*58/48;
+  ctx.save();
+  ctx.translate(x,y); if(rot) ctx.rotate(rot*Math.PI/180);
+  ctx.translate(-w/2,-h/2);
+  const d = new Path2D(sealPath(48,58,4.2));
+  ctx.save(); ctx.scale(w/48, h/58);
+  const paper = '#F7EFDF';
+  const ink   = concept==='noel' ? '#8F0E1C' : '#163C1B';
+  ctx.fillStyle=paper; ctx.fill(d);
+  ctx.lineWidth=1.6; ctx.strokeStyle='rgba(168,134,63,.75)'; ctx.stroke(d);
+  ctx.strokeStyle='rgba(' + (concept==='noel'?'143,14,28':'22,60,27') + ',.3)';
+  ctx.lineWidth=1.1; ctx.strokeRect(6.5,7,35,43);
+  ctx.save();
+  ctx.translate(24,27); ctx.scale(0.62,0.62);
+  ctx.strokeStyle=ink; ctx.lineWidth=2.6; ctx.lineJoin='round'; ctx.lineCap='round';
+  ctx.stroke(new Path2D(SYMBOLS[t.kind]));
+  ctx.restore();
+  ctx.fillStyle=ink; ctx.font='400 9px "DM Mono", monospace'; ctx.textAlign='center';
+  ctx.fillText(t.no, 24, 46);
+  ctx.restore();
+  ctx.restore();
+}
+
+function grain(ctx, W, H, n, color, alpha){
+  for(let i=0;i<n;i++){
+    ctx.fillStyle = 'rgba('+color+','+(Math.random()*alpha)+')';
+    ctx.fillRect(Math.random()*W, Math.random()*H, 1.4, 1.4);
+  }
+}
+
+async function drawPostcard(){
+  pctx.clearRect(0,0,1080,1440);
+  if(state.concept==='reverie') drawDaydreamCard(); else drawNoelCard();
+}
+
+function drawDaydreamCard(){
+  const W=1080,H=1440, x=pctx;
+  x.fillStyle='#EFE9DC'; x.fillRect(0,0,W,H);
+  grain(x,W,H,2400,'120,100,70',0.05);
+
+  x.strokeStyle='rgba(50,42,28,.26)'; x.lineWidth=1.4; x.strokeRect(46.5,46.5,W-93,H-93);
+
+  // header
+  x.fillStyle='rgba(50,42,28,.6)'; x.font='400 15px "DM Mono", monospace';
+  x.textAlign='left'; tracked(x,'2026 · SEAL No. 01',96,104,4,'left');
+  x.textAlign='center'; x.fillStyle='#7C8A62'; x.font='400 16px "DM Mono", monospace';
+  tracked(x,'JANG HANEUM · THE 2ND EP',W/2,170,7);
+
+  // layered lockup — script "Day" over condensed "DREAM"
+  x.textAlign='center';
+  x.fillStyle='#163C1B'; x.font='400 152px "Pinyon Script", cursive';
+  x.fillText('Day', W/2, 314);
+  condensed(x,'DREAM', W/2, 412, 134, 0.80, '#163C1B');
+
+  // tree, floating in the paper like a gallery plate
+  const tw = 580, th = tw*IMG.reverie.height/IMG.reverie.width, tBottom = 1110;
+  drawTreeOn(x, IMG.reverie, W/2, tBottom, tw);
+  const treeBox = {x:W/2-tw/2, y:tBottom-th, w:tw, h:th};
+
+  const hung = TRACKS.filter(t=>state.hung.has(t.no));
+  hung.forEach((t,i)=>{
+    const [ax,ay] = ANCHORS.reverie[i];
+    drawSealOn(x, t, treeBox.x + treeBox.w*ax, treeBox.y + treeBox.h*ay, 44, 'reverie', t.rot);
+  });
+
+  // footer
+  x.textAlign='center';
+  x.fillStyle='#8E8368'; x.font='400 14px "DM Mono", monospace';
+  tracked(x,'NINE TRACKS · CHRISTMAS SEAL 2026',W/2,1152,5);
+  x.strokeStyle='rgba(50,42,28,.2)'; x.lineWidth=1.2;
+  x.beginPath(); x.moveTo(150,1176); x.lineTo(W-150,1176); x.stroke();
+
+  x.textAlign='left';
+  hung.forEach((t,i)=>{
+    const col=i%3, row=Math.floor(i/3);
+    const cx0=156+col*264, cy0=1206+row*26;
+    x.fillStyle='#A8863F'; x.font='400 11px "DM Mono", monospace'; x.fillText(t.no, cx0, cy0);
+    x.fillStyle='#26331F'; x.font='400 19px "Bodoni Moda", Georgia, serif'; x.fillText(t.title, cx0+26, cy0);
+  });
+
+  x.fillStyle='#9A9078'; x.font='400 11px "DM Mono", monospace';
+  x.textAlign='left'; x.fillText('2026. 12 · @1002millionstar', 96, 1330);
+  x.textAlign='right'; x.font='400 10px "DM Mono", monospace';
+  x.fillText('FAN-MADE TRIBUTE · LYRICS © ES NATION', W-96, 1330);
+
+  drawSealStamp(x, W-196, 66, 88, 'reverie', 6);
+}
+
+function drawNoelCard(){
+  const W=1080,H=1440, x=pctx;
+  const g=x.createRadialGradient(W/2,H*0.16,60,W/2,H*0.62,W*1.0);
+  g.addColorStop(0,'#A8162A'); g.addColorStop(.45,'#8F0E1C'); g.addColorStop(1,'#54060E');
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  grain(x,W,H,1500,'255,235,205',0.05);
+
+  // tree first — the type sits over the fir, like a magazine cover
+  const tw = 700, th = tw*IMG.noel.height/IMG.noel.width, tBottom = 1250;
+  drawTreeOn(x, IMG.noel, W/2, tBottom, tw);
+  const treeBox = {x:W/2-tw/2, y:tBottom-th, w:tw, h:th};
+
+  // scrim for legibility
+  const sc = x.createRadialGradient(W/2, 170, 40, W/2, 170, 600);
+  sc.addColorStop(0,'rgba(8,20,12,.82)'); sc.addColorStop(.55,'rgba(8,20,12,.46)'); sc.addColorStop(1,'rgba(8,20,12,0)');
+  x.fillStyle=sc; x.fillRect(0,0,W,640);
+
+  // top line + stamp zone
+  x.fillStyle='rgba(250,238,214,.72)'; x.font='400 15px "DM Mono", monospace';
+  x.textAlign='left'; tracked(x,'SEAL 2026 · SEOUL',96,104,5,'left');
+  drawSealStamp(x, W-176, 54, 86, 'noel', -5);
+
+  // layered lockup
+  x.textAlign='center';
+  x.fillStyle='rgba(250,238,214,.7)'; x.font='400 14px "DM Mono", monospace';
+  tracked(x,'JANG HANEUM · THE 2ND EP',W/2,146,7);
+  x.fillStyle='#F8EEDC'; x.font='400 130px "Pinyon Script", cursive';
+  x.fillText('Noel de', W/2, 254);
+  condensed(x,'DAYDREAM', W/2, 368, 126, 0.80, '#F8EEDC');
+
+  const hung = TRACKS.filter(t=>state.hung.has(t.no));
+  hung.forEach((t,i)=>{
+    const [ax,ay] = ANCHORS.noel[i];
+    drawSealOn(x, t, treeBox.x + treeBox.w*ax, treeBox.y + treeBox.h*ay, 52, 'noel', t.rot);
+  });
+
+  // footer
+  x.textAlign='center';
+  x.fillStyle='#FAEEDA'; x.font='400 60px "Instrument Serif", Georgia, serif';
+  tracked(x,'SEAL 2026',W/2,1292,12);
+  x.fillStyle='rgba(250,238,214,.66)'; x.font='400 13px "DM Mono", monospace';
+  tracked(x,'NINE TRACKS · CHRISTMAS SEAL 2026',W/2,1322,6);
+
+  x.fillStyle='rgba(250,238,214,.42)'; x.font='400 10px "DM Mono", monospace';
+  x.textAlign='left'; x.fillText('2026. 12 · @1002millionstar', 96, 1382);
+  x.textAlign='right'; x.fillText('FAN-MADE TRIBUTE · LYRICS © ES NATION', W-96, 1382);
+}
+
+function drawSealStamp(x, px, py, w, concept, rot){
+  const h=w*60/50;
+  x.save();
+  x.translate(px + w/2, py + h/2); if(rot) x.rotate(rot*Math.PI/180);
+  x.translate(-w/2,-h/2);
+  const d=new Path2D(sealPath(50,60,4.4));
+  x.save(); x.scale(w/50, h/60);
+  x.fillStyle='#F5EBD6'; x.fill(d);
+  x.lineWidth=1.2; x.strokeStyle='rgba(168,134,63,.8)'; x.stroke(d);
+  x.strokeStyle='rgba(143,14,28,.35)'; x.lineWidth=1;
+  x.strokeRect(6,6.5,38,47);
+  x.save(); x.translate(25,26); x.scale(.52,.52);
+  x.strokeStyle='#8F0E1C'; x.lineWidth=2.6; x.lineJoin='round';
+  x.stroke(new Path2D(SYMBOLS.star));
+  x.restore();
+  x.fillStyle='#8F0E1C'; x.font='400 6px "DM Mono", monospace'; x.textAlign='center';
+  x.fillText('HANEUM', 25, 45);
+  x.font='400 7px "DM Mono", monospace'; x.fillText('2026', 25, 54);
+  x.restore();
+  x.restore();
+}
+
+document.getElementById('dlBtn').addEventListener('click', async ()=>{
+  await drawPostcard();
+  const a=document.createElement('a');
+  a.download = state.concept==='reverie' ? 'haneum_daydream_seal_2026.png' : 'haneum_noel_de_daydream_2026.png';
+  a.href = pc.toDataURL('image/png');
+  document.body.appendChild(a); a.click(); a.remove();
+  toast('Postcard saved as PNG');
+});
+
+/* toast */
+let toastT;
+function toast(msg){
+  const el=document.getElementById('toast');
+  el.textContent=msg; el.classList.add('on');
+  clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove('on'),2600);
+}
+
+/* =========================================================
+   BOOT
+   ========================================================= */
+const TREE_SRC_CREAM = '__TREE_CREAM__';
+const TREE_SRC_NOEL  = '__TREE_NOEL__';
+const IMG = {reverie:null, noel:null};
+function preload(){
+  return Promise.all([
+    ['reverie', TREE_SRC_CREAM],
+    ['noel', TREE_SRC_NOEL]
+  ].map(([k,src])=> new Promise(res=>{
+    const im = new Image();
+    im.onload = ()=>{ IMG[k]=im; res(); };
+    im.onerror = ()=> res();
+    im.src = src;
+  })));
+}
+
+function boot(){
+  document.getElementById('treeA').src = TREE_SRC_CREAM;
+  document.getElementById('treeB').src = TREE_SRC_NOEL;
+  document.getElementById('stampA').innerHTML = stampMarkup('reverie');
+  document.getElementById('stampB').innerHTML = stampMarkup('noel');
+  buildRail();
+  refreshState();
+  preload();
+}
+window.__tree = {
+  select:(no)=>toggleTrack(no),
+  setConcept,
+  clear:()=>{
+    state.hung.clear(); state.current=null; clearSeals(); refreshState();
+    lyricEl.classList.remove('show'); hintEl.classList.remove('off');
+    document.querySelectorAll('.poster').forEach(p=>p.classList.remove('done'));
+  },
+  generate: async ()=>{ await drawPostcard(); return pc.toDataURL('image/png'); },
+  setLyric:(no)=>{ chosenLyric=no; buildPicker(); drawPostcard(); },
+  hideLyric:()=>lyricEl.classList.remove('show'),
+  openModal: openPostcard,
+  state
+};
+boot();
+</script>
+</body>
+</html>
