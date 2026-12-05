@@ -14,6 +14,7 @@ haneum-tree/v2/
   build_assets.py             ← 생성 원본 → 컷아웃(webp)·배경 plate·오너먼트 앵커 좌표
   shoot.py                    ← 프리뷰 PNG 생성
   check.py                    ← 레이아웃·콘솔·인터랙션 검증 (83항목)
+  deploy.py                   ← GitHub Pages 배포 (index.html 루트 구조로 푸시)
   assets/
     tree_ivory_raw.jpg        이미지 생성 원본 — 아이보리 배경 위 전나무 (I안)
     tree_ribbon_raw.jpg       이미지 생성 원본 — 크림슨 배경 위 리본 전나무 (II안)
@@ -105,6 +106,14 @@ LD_LIBRARY_PATH=/workspace/tmp/pwlibs/root/usr/lib/x86_64-linux-gnu \
 - **UI 텍스트 영문 검사 통과** (한글은 공식 가사 인용에만)
 - iPhone 실기기 확인은 아직 (헤드리스 Chromium 기준)
 
-## 6. 남은 일
+## 6. 배포 (GitHub Pages)
+- 저장소: **`Haneum-DAYDREAM/haneum-tree`** (public) — `index.html` 이 저장소 루트에 오는 구조.
+- 푸시: `python3 haneum-tree/v2/build.py` → `python3 haneum-tree/v2/deploy.py "커밋 메시지"`
+  - `deploy.py` 가 `index.html` 의 폰트 경로를 `../assets/fonts/` → `assets/fonts/` 로 바꾸고, `haneum-tree/assets/fonts/` 를 `assets/fonts/` 로 함께 올립니다(로컬 소스는 그대로).
+  - 이미지 생성 원본(`assets/*_raw.jpg`)·이전 시안 백업(`_prev/`)은 올리지 않습니다.
+- Pages: **Settings → Pages → Source `Deploy from a branch` / `main` / `/ (root)`**. (Pickle 의 GitHub 연결로는 Pages 설정 권한이 없어 저장소 주인 계정에서 직접 켜야 합니다.)
+- 주소: `https://haneum-daydream.github.io/haneum-tree/`
+
+## 7. 남은 일
 - 실기기 사파리에서 오디오·엽서 저장(길게 눌러 사진에 저장) 확인
-- 배포(GitHub `Haneum-DAYDREAM` + Pages)는 지시받은 뒤에 — `og:image` 는 `v2_concepts_2up.png` 또는 엽서 PNG
+- `og:image` 는 `preview/v2_concepts_2up.png` 또는 엽서 PNG
